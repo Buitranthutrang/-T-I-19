@@ -34,25 +34,17 @@ F5. Mô hình SEIR, SIR thời gian liên tục; mạng nhiều lớp (gia đì
 lây riêng; chiến lược tiêm chủng tham lam có đánh giá Monte Carlo.
 
 4. Yêu cầu về thuật toán và chứng minh
-T1. Cài đặt các bộ sinh mạng trong thời gian tuyến tính theo số cạnh (Batagelj và Brandes, 2005); chứng
-minh bậc trung bình kỳ vọng của 𝐺(𝑛, 𝑝) bằng (𝑛 − 1)𝑝 và kiểm chứng thực nghiệm phân bố bậc
-của mô hình Barabási–Albert.
-T2. Cài đặt thuật toán Brandes tính độ trung gian 𝒪(|𝑉 ||𝐸|) và thuật toán Tarjan tìm đỉnh cắt; chứng
-minh tính đúng của tiêu chí low.
-T3. Chứng minh rằng khi 𝛾 = 1 (mỗi đỉnh nhiễm đúng một bước), tập đỉnh từng nhiễm có cùng phân
-phối với thành phần liên thông chứa nguồn trong đồ thị con thu được bằng cách giữ mỗi cạnh độc
-lập với xác suất 𝛽 (thẩm thấu cạnh).
-T4. Thuật toán Newman–Ziff (2000): cấu trúc hợp–tìm với hợp theo hạng và nén đường tính kích thước
-thành phần lớn nhất cho mọi mức thẩm thấu trong một lần quét; chứng minh tính đúng của cấu trúc
-hợp–tìm (ứng viên M6), trình bày phân tích khấu hao 𝒪(𝛼(𝑛)) mỗi thao tác (Tarjan, 1975).
-T5. Mô phỏng hướng sự kiện cho SIR thời gian liên tục bằng hàng đợi ưu tiên, 𝒪((|𝑉 | + |𝐸|)log |𝑉 |)
-mỗi lần chạy; lập luận tương đương về phân phối với thuật toán Gillespie khi các thời gian có phân
-phối mũ; xác định số lần lặp để sai số chuẩn nhỏ hơn ngưỡng cho trước.
-T6. Rút ra 𝒯𝑐
-trên mô hình cấu hình bằng quá trình phân nhánh và hàm sinh. Chỉ ra bằng phản ví dụ
-rằng hàm “số đỉnh được cứu” theo tập tiêm chủng nói chung không dưới môđun (khác bài toán cực
-đại ảnh hưởng của Kempe, Kleinberg và Tardos, 2003), nên tham lam không có bảo đảm 1 − 1/𝑒;
-cài đặt tham lam với đánh giá lười (CELF, Leskovec và cộng sự, 2007).
+T1. Cài đặt các bộ sinh mạng trong thời gian tuyến tính theo số cạnh (Batagelj và Brandes, 2005); chứng minh bậc trung bình kỳ vọng của 𝐺(𝑛, 𝑝) bằng (𝑛 − 1)𝑝 và kiểm chứng thực nghiệm phân bố bậc của mô hình Barabási–Albert.
+
+T2. Cài đặt thuật toán Brandes tính độ trung gian 𝒪(|𝑉 ||𝐸|) và thuật toán Tarjan tìm đỉnh cắt; chứng minh tính đúng của tiêu chí low.
+
+T3. Chứng minh rằng khi 𝛾 = 1 (mỗi đỉnh nhiễm đúng một bước), tập đỉnh từng nhiễm có cùng phân phối với thành phần liên thông chứa nguồn trong đồ thị con thu được bằng cách giữ mỗi cạnh độc lập với xác suất 𝛽 (thẩm thấu cạnh).
+
+T4. Thuật toán Newman–Ziff (2000): cấu trúc hợp–tìm với hợp theo hạng và nén đường tính kích thước thành phần lớn nhất cho mọi mức thẩm thấu trong một lần quét; chứng minh tính đúng của cấu trúc hợp–tìm (ứng viên M6), trình bày phân tích khấu hao 𝒪(𝛼(𝑛)) mỗi thao tác (Tarjan, 1975).
+
+T5. Mô phỏng hướng sự kiện cho SIR thời gian liên tục bằng hàng đợi ưu tiên, 𝒪((|𝑉 | + |𝐸|)log |𝑉 |) mỗi lần chạy; lập luận tương đương về phân phối với thuật toán Gillespie khi các thời gian có phân phối mũ; xác định số lần lặp để sai số chuẩn nhỏ hơn ngưỡng cho trước.
+
+T6. Rút ra 𝒯𝑐 trên mô hình cấu hình bằng quá trình phân nhánh và hàm sinh. Chỉ ra bằng phản ví dụ rằng hàm “số đỉnh được cứu” theo tập tiêm chủng nói chung không dưới môđun (khác bài toán cực đại ảnh hưởng của Kempe, Kleinberg và Tardos, 2003), nên tham lam không có bảo đảm 1 − 1/𝑒; cài đặt tham lam với đánh giá lười (CELF, Leskovec và cộng sự, 2007).
 
 
 5. Dữ liệu và tiêu chí nghiệm thu
